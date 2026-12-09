@@ -1,0 +1,13 @@
+fid,method,eps,Nf,L,xhat,Ex,Ef,stop,last_steps
+3,golden,0.0001,26,0.0001634254,0.37000628,6.279919e-06,3.9437383e-11,interval,
+3,brent,0.0001,10,0.0001,0.37,0,0,interval,"parabola,golden,golden,golden,parabola"
+3,golden,1e-06,36,1.3287496e-06,0.37000024,2.4063921e-07,5.7907228e-14,interval,
+3,brent,1e-06,10,1e-06,0.37,0,0,interval,"parabola,golden,golden,golden,parabola"
+4,golden,0.0001,26,0.0001634254,0.37000628,6.279919e-06,6.279919e-06,interval,
+4,brent,0.0001,22,0.00014110318,0.36995456,4.5435054e-05,4.5435054e-05,interval,"parabola,parabola,parabola,parabola,parabola"
+4,golden,1e-06,36,1.3287496e-06,0.37000024,2.4063921e-07,2.4063921e-07,interval,
+4,brent,1e-06,27,1.7139047e-06,0.37000028,2.8098245e-07,2.8098245e-07,interval,"parabola,parabola,golden,parabola,parabola"
+5,golden,0.0001,26,0.0001634254,0.37000628,6.279919e-06,1.5553072e-21,interval,
+5,brent,0.0001,21,0.00011679852,0.36999466,5.3393989e-06,8.1277337e-22,interval,"parabola,parabola,parabola,parabola,parabola"
+5,golden,1e-06,36,1.3287496e-06,0.37000024,2.4063921e-07,3.3532471e-27,interval,
+5,brent,1e-06,24,1.1025785e-06,0.37000005,5.119216e-08,6.8677398e-30,interval,"parabola,parabola,parabola,parabola,parabola"
